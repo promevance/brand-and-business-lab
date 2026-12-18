@@ -2,7 +2,7 @@
 
 **Bring Out the Happy in You.**
 
-apromée is a fictional burger-and-chicken quick-service restaurant brand. It began as a SQL assignment, a data model for a fast-food chain, and grew into a full brand and business proposal. The name is coined from *promere*, the Latin verb for bringing forth or drawing out: good food brings out the happy, expressive side of people. The same root gave English *prompt*, which suits a quick-service business.
+apromée is a fictional burger-and-chicken quick-service restaurant brand. It began as a SQL challenge, a data model for a fast-food chain, and grew into a full brand and business proposal. The name is coined from *promere*, the Latin verb for bringing forth or drawing out: good food brings out the happy, expressive side of people. The same root gave English *prompt*, which suits a quick-service business.
 
 This is a concept and planning project, not a trading business, and it is not client work. The strategy, positioning, name, visual identity, commercial case, business plan and financial projections below are all my own work.
 
@@ -44,7 +44,7 @@ Together the documents are meant to be enough for someone with the funding to ta
 - **Mature restaurant (base case):** about 210 orders a day, a €13.50 average ticket including VAT, about €928,000 net sales a year, restaurant EBITDA of about 13.5%.
 - **Break-even and payback:** about 144 orders a day to cover fixed costs; a €400,000 investment repaid in around four and a half years from opening.
 - **Funding:** validate first (about €150,000 in 2027), then release capital in tranches against performance gates. A five-restaurant rollout by 2031 needs about €3.3 million including a 10% contingency and a cash reserve; a three-restaurant plan needs about €2.2 million.
-- **Group result:** in the base case the group stays loss-making after central overhead through 2031, which is why the plan recommends staged funding.
+- **Group result:** in the base case the restaurant group stays loss-making after central overhead through 2031, which is why the plan recommends staged funding.
 
 ## Read this as
 
@@ -52,4 +52,4 @@ A pre-investment recommendation. It is not a guarantee of performance or a valua
 
 ## Related
 
-The SQL project this began as, a data model for the same fictional chain, is in my data portfolio: [apromée: a Restaurant Chain Data Model](https://promevance.github.io/projects/apromee-restaurant-data-model/). I designed the data model as part of a six-person course group.
+The SQL project this began as, a data model for the same fictional chain, is in my data portfolio: [apromée: a Restaurant Chain Data Model](https://promevance.github.io/projects/apromee-restaurant-data-model/). I built it end to end on my own.
