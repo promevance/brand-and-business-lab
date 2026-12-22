@@ -9,6 +9,7 @@ Real client engagements are documented in [product-portfolio](https://github.com
 | Folder | Project | What it is |
 |---|---|---|
 | [`apromee/`](apromee/) | **apromée**, a burger-and-chicken restaurant brand | Brand strategy and identity, business concept and commercial case, a business plan with five-year financial projections, logo files and a design system. A pre-investment proposal that someone with about €3.3 million could take forward. |
+| [`realis-emo/`](realis-emo/) | **REALIS EMO**, a Madrid property intelligence brand | A concept property intelligence and advisory brand built to carry a market analysis: naming rationale, positioning, personality, a Bodoni Moda wordmark system, a green-led palette, tone of voice and a development roadmap, with the production logo pack. |
 
 More projects will be added as their own folders.
 
